@@ -233,13 +233,9 @@ metadata:
   run_ui: false
 
 test_plan:
-  current_focus:
-    - "Authentication system with JWT tokens"
-    - "Security dashboard API endpoints"
-    - "Mock security data generators"
-    - "SOC help request endpoint"
+  current_focus: []
   stuck_tasks: []
-  test_all: true
+  test_all: false
   test_priority: "high_first"
 
 agent_communication:
